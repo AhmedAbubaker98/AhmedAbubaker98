@@ -2,7 +2,7 @@
 
 ### Period
 - from: 2019-01-01T00:00:00Z
-- to: 2026-11-28T06:11:16Z
+- to: 2026-11-29T05:30:00Z
 - commit_selection: higher
 
 ### Totals

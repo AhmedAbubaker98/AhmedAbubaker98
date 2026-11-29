@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T06:12:42Z",
+  "generated_at": "2026-11-29T05:31:32Z",
   "mode": "hybrid_accurate_with_dated_graphql_fallback",
   "period": {
     "from": "2019-01-01T00:00:00Z",
-    "to": "2026-11-28T06:11:16Z"
+    "to": "2026-11-29T05:30:00Z"
   },
   "selection": {
     "commit_selection": "higher",
@@ -33,7 +33,7 @@
       ],
       "period": {
         "from": "2019-01-01T00:00:00Z",
-        "to": "2026-11-28T06:11:16Z"
+        "to": "2026-11-29T05:30:00Z"
       },
       "fallback_error": null
     },
@@ -52,7 +52,7 @@
       ],
       "period": {
         "from": "2019-01-01T00:00:00Z",
-        "to": "2026-11-28T06:11:16Z"
+        "to": "2026-11-29T05:30:00Z"
       },
       "fallback_error": null
     }
