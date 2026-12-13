@@ -56,7 +56,7 @@
 <rect class="cell l0" x="88" y="139" width="12" height="12" rx="2" style="--i:19;"><title>2026-01-03: 0 commits</title></rect>
 <rect class="cell l0" x="88" y="154" width="12" height="12" rx="2" style="--i:20;"><title>2026-01-04: 0 commits</title></rect>
 <rect class="cell l0" x="103" y="64" width="12" height="12" rx="2" style="--i:21;"><title>2026-01-05: 0 commits</title></rect>
-<rect class="cell l4" x="103" y="79" width="12" height="12" rx="2" style="--i:22;"><title>2026-01-06: 6 commits</title></rect>
+<rect class="cell l3" x="103" y="79" width="12" height="12" rx="2" style="--i:22;"><title>2026-01-06: 6 commits</title></rect>
 <rect class="cell l1" x="103" y="94" width="12" height="12" rx="2" style="--i:23;"><title>2026-01-07: 1 commits</title></rect>
 <rect class="cell l1" x="103" y="109" width="12" height="12" rx="2" style="--i:24;"><title>2026-01-08: 1 commits</title></rect>
 <rect class="cell l0" x="103" y="124" width="12" height="12" rx="2" style="--i:25;"><title>2026-01-09: 0 commits</title></rect>
@@ -69,7 +69,7 @@
 <rect class="cell l4" x="118" y="124" width="12" height="12" rx="2" style="--i:32;"><title>2026-01-16: 12 commits</title></rect>
 <rect class="cell l4" x="118" y="139" width="12" height="12" rx="2" style="--i:33;"><title>2026-01-17: 8 commits</title></rect>
 <rect class="cell l3" x="118" y="154" width="12" height="12" rx="2" style="--i:34;"><title>2026-01-18: 4 commits</title></rect>
-<rect class="cell l4" x="133" y="64" width="12" height="12" rx="2" style="--i:35;"><title>2026-01-19: 6 commits</title></rect>
+<rect class="cell l3" x="133" y="64" width="12" height="12" rx="2" style="--i:35;"><title>2026-01-19: 6 commits</title></rect>
 <rect class="cell l4" x="133" y="79" width="12" height="12" rx="2" style="--i:36;"><title>2026-01-20: 8 commits</title></rect>
 <rect class="cell l1" x="133" y="94" width="12" height="12" rx="2" style="--i:37;"><title>2026-01-21: 1 commits</title></rect>
 <rect class="cell l0" x="133" y="109" width="12" height="12" rx="2" style="--i:38;"><title>2026-01-22: 0 commits</title></rect>
@@ -79,7 +79,7 @@
 <rect class="cell l2" x="148" y="64" width="12" height="12" rx="2" style="--i:42;"><title>2026-01-26: 2 commits</title></rect>
 <rect class="cell l0" x="148" y="79" width="12" height="12" rx="2" style="--i:43;"><title>2026-01-27: 0 commits</title></rect>
 <rect class="cell l1" x="148" y="94" width="12" height="12" rx="2" style="--i:44;"><title>2026-01-28: 1 commits</title></rect>
-<rect class="cell l4" x="148" y="109" width="12" height="12" rx="2" style="--i:45;"><title>2026-01-29: 6 commits</title></rect>
+<rect class="cell l3" x="148" y="109" width="12" height="12" rx="2" style="--i:45;"><title>2026-01-29: 6 commits</title></rect>
 <rect class="cell l0" x="148" y="124" width="12" height="12" rx="2" style="--i:46;"><title>2026-01-30: 0 commits</title></rect>
 <rect class="cell l0" x="148" y="139" width="12" height="12" rx="2" style="--i:47;"><title>2026-01-31: 0 commits</title></rect>
 <rect class="cell l0" x="148" y="154" width="12" height="12" rx="2" style="--i:48;"><title>2026-02-01: 0 commits</title></rect>
@@ -106,7 +106,7 @@
 <rect class="cell l3" x="193" y="154" width="12" height="12" rx="2" style="--i:69;"><title>2026-02-22: 5 commits</title></rect>
 <rect class="cell l3" x="208" y="64" width="12" height="12" rx="2" style="--i:70;"><title>2026-02-23: 3 commits</title></rect>
 <rect class="cell l1" x="208" y="79" width="12" height="12" rx="2" style="--i:71;"><title>2026-02-24: 1 commits</title></rect>
-<rect class="cell l4" x="208" y="94" width="12" height="12" rx="2" style="--i:72;"><title>2026-02-25: 6 commits</title></rect>
+<rect class="cell l3" x="208" y="94" width="12" height="12" rx="2" style="--i:72;"><title>2026-02-25: 6 commits</title></rect>
 <rect class="cell l0" x="208" y="109" width="12" height="12" rx="2" style="--i:73;"><title>2026-02-26: 0 commits</title></rect>
 <rect class="cell l0" x="208" y="124" width="12" height="12" rx="2" style="--i:74;"><title>2026-02-27: 0 commits</title></rect>
 <rect class="cell l0" x="208" y="139" width="12" height="12" rx="2" style="--i:75;"><title>2026-02-28: 0 commits</title></rect>
@@ -163,7 +163,7 @@
 <rect class="cell l0" x="328" y="64" width="12" height="12" rx="2" style="--i:126;"><title>2026-04-20: 0 commits</title></rect>
 <rect class="cell l0" x="328" y="79" width="12" height="12" rx="2" style="--i:127;"><title>2026-04-21: 0 commits</title></rect>
 <rect class="cell l1" x="328" y="94" width="12" height="12" rx="2" style="--i:128;"><title>2026-04-22: 1 commits</title></rect>
-<rect class="cell l4" x="328" y="109" width="12" height="12" rx="2" style="--i:129;"><title>2026-04-23: 6 commits</title></rect>
+<rect class="cell l3" x="328" y="109" width="12" height="12" rx="2" style="--i:129;"><title>2026-04-23: 6 commits</title></rect>
 <rect class="cell l0" x="328" y="124" width="12" height="12" rx="2" style="--i:130;"><title>2026-04-24: 0 commits</title></rect>
 <rect class="cell l0" x="328" y="139" width="12" height="12" rx="2" style="--i:131;"><title>2026-04-25: 0 commits</title></rect>
 <rect class="cell l0" x="328" y="154" width="12" height="12" rx="2" style="--i:132;"><title>2026-04-26: 0 commits</title></rect>
@@ -387,10 +387,17 @@
 <rect class="cell l0" x="808" y="64" width="12" height="12" rx="2" style="--i:350;"><title>2026-11-30: 0 commits</title></rect>
 <rect class="cell l0" x="808" y="79" width="12" height="12" rx="2" style="--i:351;"><title>2026-12-01: 0 commits</title></rect>
 <rect class="cell l4" x="808" y="94" width="12" height="12" rx="2" style="--i:352;"><title>2026-12-02: 17 commits</title></rect>
-<rect class="cell l3" x="808" y="109" width="12" height="12" rx="2" style="--i:353;"><title>2026-12-03: 4 commits</title></rect>
+<rect class="cell l4" x="808" y="109" width="12" height="12" rx="2" style="--i:353;"><title>2026-12-03: 11 commits</title></rect>
 <rect class="cell l1" x="808" y="124" width="12" height="12" rx="2" style="--i:354;"><title>2026-12-04: 1 commits</title></rect>
 <rect class="cell l0" x="808" y="139" width="12" height="12" rx="2" style="--i:355;"><title>2026-12-05: 0 commits</title></rect>
 <rect class="cell l0" x="808" y="154" width="12" height="12" rx="2" style="--i:356;"><title>2026-12-06: 0 commits</title></rect>
+<rect class="cell l2" x="823" y="64" width="12" height="12" rx="2" style="--i:357;"><title>2026-12-07: 2 commits</title></rect>
+<rect class="cell l0" x="823" y="79" width="12" height="12" rx="2" style="--i:358;"><title>2026-12-08: 0 commits</title></rect>
+<rect class="cell l0" x="823" y="94" width="12" height="12" rx="2" style="--i:359;"><title>2026-12-09: 0 commits</title></rect>
+<rect class="cell l0" x="823" y="109" width="12" height="12" rx="2" style="--i:360;"><title>2026-12-10: 0 commits</title></rect>
+<rect class="cell l0" x="823" y="124" width="12" height="12" rx="2" style="--i:361;"><title>2026-12-11: 0 commits</title></rect>
+<rect class="cell l3" x="823" y="139" width="12" height="12" rx="2" style="--i:362;"><title>2026-12-12: 6 commits</title></rect>
+<rect class="cell l0" x="823" y="154" width="12" height="12" rx="2" style="--i:363;"><title>2026-12-13: 0 commits</title></rect>
 <rect class="l0" x="28" y="184" width="10" height="10" rx="2"/>
 <text class="legend" x="44" y="194">No commits</text>
 <rect class="l1" x="188" y="184" width="10" height="10" rx="2"/>
@@ -398,9 +405,9 @@
 <rect class="l2" x="348" y="184" width="10" height="10" rx="2"/>
 <text class="legend" x="364" y="194">Mid &lt;= 2</text>
 <rect class="l3" x="508" y="184" width="10" height="10" rx="2"/>
-<text class="legend" x="524" y="194">High &lt;= 5</text>
+<text class="legend" x="524" y="194">High &lt;= 6</text>
 <rect class="l4" x="668" y="184" width="10" height="10" rx="2"/>
-<text class="legend" x="684" y="194">Peak &gt; 5</text>
+<text class="legend" x="684" y="194">Peak &gt; 6</text>
 <text class="annotation-main" x="274" y="115" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 274 115)"><tspan x="274" dy="-0.35em">NATIONAL</tspan><tspan x="274" dy="1.1em">HOLIDAY</tspan></text>
 <text class="annotation-secondary" x="574" y="115" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 574 115)">SABBATICAL</text>
 </svg>
