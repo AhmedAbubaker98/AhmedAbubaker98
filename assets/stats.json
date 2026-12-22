@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-21T03:54:25Z",
+  "generated_at": "2026-12-22T05:29:11Z",
   "mode": "hybrid_accurate_with_dated_graphql_fallback",
   "period": {
     "from": "2019-01-01T00:00:00Z",
-    "to": "2026-12-21T03:52:54Z"
+    "to": "2026-12-22T05:27:49Z"
   },
   "selection": {
     "commit_selection": "higher",
     "graphql_fallback_enabled": true
   },
   "totals": {
-    "commits": 580,
-    "accurate_commits": 576,
-    "fallback_commits": 579,
-    "prs": 59,
-    "issues": 24,
+    "commits": 605,
+    "accurate_commits": 600,
+    "fallback_commits": 604,
+    "prs": 75,
+    "issues": 55,
     "restricted": 0
   },
   "breakdown": {
     "AhmedAbubaker98": {
-      "commits": 389,
+      "commits": 414,
       "final_source": "graphql_contributions",
-      "accurate_commits": 385,
-      "fallback_commits": 389,
-      "prs": 24,
-      "issues": 1,
+      "accurate_commits": 409,
+      "fallback_commits": 414,
+      "prs": 40,
+      "issues": 32,
       "restricted": 0,
-      "repos_scanned": 43,
+      "repos_scanned": 45,
       "repos_with_errors": 0,
       "emails": [
         "ahmedkata@gmail.com"
       ],
       "period": {
         "from": "2019-01-01T00:00:00Z",
-        "to": "2026-12-21T03:52:54Z"
+        "to": "2026-12-22T05:27:49Z"
       },
       "fallback_error": null
     },
@@ -52,7 +52,7 @@
       ],
       "period": {
         "from": "2019-01-01T00:00:00Z",
-        "to": "2026-12-21T03:52:54Z"
+        "to": "2026-12-22T05:27:49Z"
       },
       "fallback_error": null
     }
@@ -100,7 +100,9 @@
       "AhmedAbubaker98/skills-secure-repository-supply-chain": 5,
       "AhmedAbubaker98/slim": 3,
       "AhmedAbubaker98/Vercelw": 1,
-      "SHARD-Infrastructure/landing-page": 1,
+      "SHARD-Infrastructure/demo-repository": 1,
+      "SHARD-Infrastructure/landing-page": 12,
+      "SHARD-Infrastructure/shard-0.14": 12,
       "SIRELKHATIMeng/sallaops-production-for-test": 0
     },
     "AhmedElagibMarkaba": {
@@ -293,7 +295,10 @@
       "2026-12-04": 1,
       "2026-12-07": 2,
       "2026-12-12": 6,
-      "2026-12-15": 1
+      "2026-12-15": 1,
+      "2026-12-20": 2,
+      "2026-12-21": 21,
+      "2026-12-22": 1
     },
     "combined_by_month": {
       "2023-01": 8,
@@ -329,7 +334,7 @@
       "2026-09": 9,
       "2026-10": 60,
       "2026-11": 8,
-      "2026-12": 38
+      "2026-12": 62
     },
     "by_account_by_day": {
       "AhmedAbubaker98": {
@@ -437,7 +442,10 @@
         "2026-12-04": 1,
         "2026-12-07": 2,
         "2026-12-12": 6,
-        "2026-12-15": 1
+        "2026-12-15": 1,
+        "2026-12-20": 2,
+        "2026-12-21": 21,
+        "2026-12-22": 1
       },
       "AhmedElagibMarkaba": {
         "2025-08-21": 1,
@@ -529,7 +537,7 @@
         "2026-09": 9,
         "2026-10": 60,
         "2026-11": 8,
-        "2026-12": 38
+        "2026-12": 62
       },
       "AhmedElagibMarkaba": {
         "2025-08": 3,
@@ -734,8 +742,16 @@
         "AhmedAbubaker98/Vercelw": {
           "2024-01-01": 1
         },
+        "SHARD-Infrastructure/demo-repository": {
+          "2026-12-22": 1
+        },
         "SHARD-Infrastructure/landing-page": {
-          "2026-12-15": 1
+          "2026-12-15": 1,
+          "2026-12-21": 11
+        },
+        "SHARD-Infrastructure/shard-0.14": {
+          "2026-12-20": 2,
+          "2026-12-21": 10
         }
       },
       "AhmedElagibMarkaba": {
