@@ -2,25 +2,25 @@
 
 ### Period
 - from: 2019-01-01T00:00:00Z
-- to: 2026-12-22T05:27:49Z
+- to: 2026-12-23T04:42:51Z
 - commit_selection: higher
 
 ### Totals
-- commits: 605
-- accurate_commits: 600
-- fallback_commits: 604
-- prs: 75
-- issues: 55
+- commits: 635
+- accurate_commits: 631
+- fallback_commits: 634
+- prs: 95
+- issues: 68
 - restricted: 0
 
 ### Breakdown
 
 **AhmedAbubaker98**
-- commits: 414 (graphql_contributions)
-- accurate_commits: 409
-- fallback_commits: 414
-- prs: 40
-- issues: 32
+- commits: 444 (graphql_contributions)
+- accurate_commits: 440
+- fallback_commits: 444
+- prs: 60
+- issues: 45
 - restricted: 0
 - repos_scanned: 45
 - repos_with_errors: 0
